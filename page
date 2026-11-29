@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDITFLOW | Privacy Policy</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5f7;
+    color: #252b36;
+    line-height: 1.8;
+    margin: 0;
+    padding: 30px;
+}
+main {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+}
+h1 { color: #18243b; }
+h2 { font-size: 20px; }
+</style>
+</head>
+<body>
+<main>
+<h1>EDITFLOW Privacy Policy</h1>
+<p>Effective date: November 29, 2026</p>
+
+<h2>1. Introduction</h2>
+<p>EDITFLOW Automation is an internal business tool
+designed to manage Pinterest content, publishing,
+and marketing analytics.</p>
+
+<h2>2. Information We Access</h2>
+<p>With authorized permissions, the application may
+access Pinterest account information, Pins, boards,
+publishing information, and engagement analytics.</p>
+
+<h2>3. Use of Information</h2>
+<p>Information is used for content management,
+marketing automation, publishing, and performance
+analysis.</p>
+
+<h2>4. Data Sharing</h2>
+<p>We do not sell or rent Pinterest user data.
+Authorized hosting and automation providers may
+process information necessary to operate the tool.</p>
+
+<h2>5. Data Security</h2>
+<p>We aim to protect information through secure
+authentication and restricted access.</p>
+
+<h2>6. Data Retention and Deletion</h2>
+<p>Information is retained only as necessary for
+authorized operations. Users may revoke access
+through Pinterest settings and request deletion
+of stored information.</p>
+
+<h2>7. Third-Party Services</h2>
+<p>EDITFLOW uses the Pinterest API and is not
+affiliated with or endorsed by Pinterest.</p>
+
+<h2>8. Policy Updates</h2>
+<p>This policy may be updated as application
+functionality and requirements change.</p>
+
+<h2>9. Contact</h2>
+<p>For privacy inquiries or data deletion requests,
+contact: alihaiderhere01@gmail.com</p>
+
+</main>
+</body>
+</html>
